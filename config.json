@@ -1,0 +1,39 @@
+{
+  "name": "Matsaya",
+  "version": "0.1.0",
+  "description": "Simple fish-trading system - catch small fish, build slow",
+  
+  "trading": {
+    "target_per_trade": 500,
+    "max_daily_loss": 2500,
+    "max_positions_per_day": 5,
+    "position_size": 1,
+    "intraday_only": true
+  },
+  
+  "risk": {
+    "stop_loss": 500,
+    "tsl_activate_at": 300,
+    "cooling_off_minutes": 30
+  },
+  
+  "indicators": {
+    "ema_period": 20,
+    "use_adx": false
+  },
+  
+  "symbols": {
+    "nifty": "^NSEI",
+    "sensex": "^BSESN"
+  },
+  
+  "broker": {
+    "provider": "shoonya",
+    "oauth_tokens_file": "/home/trading_ceo/python-trader/Shoonya_oAuthAPI-py/cred.yml"
+  },
+  
+  "logs": {
+    "path": "./logs",
+    "level": "INFO"
+  }
+}
